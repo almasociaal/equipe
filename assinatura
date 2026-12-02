@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns="http://www.w3.org/1999/xhtml" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="x-apple-disable-message-reformatting">
+<meta name="format-detection" content="telephone=no, date=no, address=no, email=no">
+<title>Nova versão da sua assinatura de e-mail</title>
+<!--[if mso]>
+<noscript><xml><o:OfficeDocumentSettings><o:PixelsPerInch>96</o:PixelsPerInch></o:OfficeDocumentSettings></xml></noscript>
+<style>td, th, div, p, a, h1, span { font-family: Arial, Helvetica, sans-serif !important; }</style>
+<![endif]-->
+<!--[if !mso]><!-->
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,700;1,200;1,800&display=swap" rel="stylesheet">
+<!--<![endif]-->
+<style>
+  body { margin:0; padding:0; width:100% !important; -webkit-text-size-adjust:100%; -ms-text-size-adjust:100%; }
+  table { border-collapse:collapse; mso-table-lspace:0pt; mso-table-rspace:0pt; }
+  img { border:0; outline:none; text-decoration:none; -ms-interpolation-mode:bicubic; display:block; }
+  a { color:#0B4E8A; }
+  @media screen and (max-width:620px) {
+    .container { width:100% !important; }
+    .px { padding-left:22px !important; padding-right:22px !important; }
+    .ava-img { width:80px !important; height:auto !important; }
+    .ava-col { width:92px !important; }
+    .h1 { font-size:24px !important; line-height:30px !important; }
+    .chip a { padding:10px 10px !important; }
+    .slogan { font-size:13px !important; line-height:19px !important; }
+  }
+</style>
+</head>
+<body style="margin:0; padding:0; background-color:#F4EBCB;">
+
+<!-- Pré-cabeçalho: aparece na prévia da caixa de entrada -->
+<div style="display:none; max-height:0; overflow:hidden; mso-hide:all; font-size:1px; line-height:1px; color:#F4EBCB;">
+  Ajustamos o tamanho da assinatura para o Outlook. Veja como baixar a nova versão.&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;
+</div>
+
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#F4EBCB;">
+<tr><td align="center" style="padding:24px 10px;">
+
+  <!--[if mso]><table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0"><tr><td><![endif]-->
+  <table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px; max-width:600px; background-color:#FEF7DD;">
+
+    <!-- FAIXA VINHO DE ABERTURA COM LOGO BEGE -->
+    <tr>
+      <td align="center" bgcolor="#7A0E2A" style="background-color:#7A0E2A; padding:28px 20px;">
+        <img src="COLE_AQUI_A_URL_DE_logo-alma-social-bege.png" width="180" alt="Instituto Alma Social" style="width:180px; max-width:180px; height:auto; color:#FEF7DD; font-family:Arial, Helvetica, sans-serif; font-size:16px; font-weight:bold;">
+      </td>
+    </tr>
+
+    <!-- AVA: IMAGEM À ESQUERDA, TEXTO À DIREITA (também no celular) -->
+    <tr>
+      <td class="px" style="padding:32px 40px 8px 40px;">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+          <tr>
+            <td class="ava-col" width="120" valign="top" style="width:120px; padding-right:16px;">
+              <img class="ava-img" src="COLE_AQUI_A_URL_DE_ava-avatar-email.png" width="104" height="104" alt="Ava" style="width:104px; max-width:104px; height:auto; border:0;">
+            </td>
+            <td valign="middle" style="font-family:'Archivo', Arial, Helvetica, sans-serif; color:#2E2326;">
+              <p style="margin:0 0 8px 0; font-size:20px; line-height:26px; font-weight:700; color:#7A0E2A;">Olá, *|PRIMEIRO_NOME|*!</p>
+              <p style="margin:0; font-size:15px; line-height:23px; color:#2E2326;">Voltei para corrigir um detalhe do meu último e-mail e deixar com você uma nova versão da sua assinatura.</p>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+
+    <!-- TÍTULO COM CANTONEIRAS DOURADAS -->
+    <tr>
+      <td class="px" style="padding:24px 40px 8px 40px;">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+          <tr>
+            <td width="22" height="22" style="width:22px; height:22px; border-top:2px solid #B5A36D; border-left:2px solid #B5A36D; border-top-left-radius:6px; font-size:0; line-height:0;">&nbsp;</td>
+            <td style="font-size:0; line-height:0;">&nbsp;</td>
+            <td width="22" style="width:22px; font-size:0; line-height:0;">&nbsp;</td>
+          </tr>
+          <tr>
+            <td style="font-size:0; line-height:0;">&nbsp;</td>
+            <td align="center" style="padding:6px 8px; font-family:'Archivo', Arial, Helvetica, sans-serif;">
+              <h1 class="h1" style="margin:0; font-size:28px; line-height:34px; font-style:italic; color:#7A0E2A; text-transform:uppercase; letter-spacing:0.5px;">
+                <span style="font-weight:200;">Sua assinatura</span><br>
+                <span style="font-weight:800;">em nova versão</span>
+              </h1>
+            </td>
+            <td style="font-size:0; line-height:0;">&nbsp;</td>
+          </tr>
+          <tr>
+            <td style="font-size:0; line-height:0;">&nbsp;</td>
+            <td style="font-size:0; line-height:0;">&nbsp;</td>
+            <td width="22" height="22" style="width:22px; height:22px; border-bottom:2px solid #B5A36D; border-right:2px solid #B5A36D; border-bottom-right-radius:6px; font-size:0; line-height:0;">&nbsp;</td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+
+    <!-- PEDIDO DE DESCULPAS -->
+    <tr>
+      <td class="px" style="padding:20px 40px 8px 40px; font-family:'Archivo', Arial, Helvetica, sans-serif; color:#2E2326; font-size:15px; line-height:24px;">
+        <p style="margin:0 0 14px 0;">Os arquivos de assinatura que enviei anteriormente estavam com uma proporção maior do que o Outlook comporta, o que pode ter feito a assinatura aparecer grande demais nas suas mensagens. <strong>Peço desculpas pelo transtorno.</strong></p>
+        <p style="margin:0;">Os arquivos já foram refeitos e estão prontos para uso. Basta substituir a versão anterior pela nova, seguindo os passos abaixo.</p>
+      </td>
+    </tr>
+
+    <!-- PASSO A PASSO -->
+    <tr>
+      <td class="px" style="padding:20px 40px 8px 40px;">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#FFFBEE; border:1px solid #E6DAB4;">
+          <tr>
+            <td style="padding:22px 24px 6px 24px; font-family:'Archivo', Arial, Helvetica, sans-serif;">
+              <p style="margin:0; font-size:17px; line-height:22px; font-style:italic; color:#0B4E8A; text-transform:uppercase;"><span style="font-weight:200;">Como trocar</span> <span style="font-weight:800;">sua assinatura</span></p>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:10px 24px 22px 24px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                <tr>
+                  <td width="34" valign="top" style="width:34px; padding:6px 0; font-family:'Archivo', Arial, Helvetica, sans-serif; font-size:18px; line-height:22px; font-weight:800; font-style:italic; color:#B5A36D;">1</td>
+                  <td valign="top" style="padding:6px 0; font-family:'Archivo', Arial, Helvetica, sans-serif; font-size:15px; line-height:23px; color:#2E2326;"><strong>Clique no seu nome</strong> na lista abaixo para baixar o arquivo da sua nova assinatura.</td>
+                </tr>
+                <tr>
+                  <td width="34" valign="top" style="width:34px; padding:6px 0; font-family:'Archivo', Arial, Helvetica, sans-serif; font-size:18px; line-height:22px; font-weight:800; font-style:italic; color:#B5A36D;">2</td>
+                  <td valign="top" style="padding:6px 0; font-family:'Archivo', Arial, Helvetica, sans-serif; font-size:15px; line-height:23px; color:#2E2326;"><strong>Abra as configurações de assinatura do Outlook.</strong> No Outlook clássico: <em>Arquivo &gt; Opções &gt; Email &gt; Assinaturas</em>. No novo Outlook e na versão web: <em>Configurações &gt; Contas &gt; Assinaturas</em>.</td>
+                </tr>
+                <tr>
+                  <td width="34" valign="top" style="width:34px; padding:6px 0; font-family:'Archivo', Arial, Helvetica, sans-serif; font-size:18px; line-height:22px; font-weight:800; font-style:italic; color:#B5A36D;">3</td>
+                  <td valign="top" style="padding:6px 0; font-family:'Archivo', Arial, Helvetica, sans-serif; font-size:15px; line-height:23px; color:#2E2326;"><strong>Apague a assinatura antiga</strong> para que ela não continue aparecendo nas suas mensagens.</td>
+                </tr>
+                <tr>
+                  <td width="34" valign="top" style="width:34px; padding:6px 0; font-family:'Archivo', Arial, Helvetica, sans-serif; font-size:18px; line-height:22px; font-weight:800; font-style:italic; color:#B5A36D;">4</td>
+                  <td valign="top" style="padding:6px 0; font-family:'Archivo', Arial, Helvetica, sans-serif; font-size:15px; line-height:23px; color:#2E2326;"><strong>Insira a nova assinatura</strong> no mesmo lugar e salve.</td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+
+    <!-- LISTA DE NOMES: cada pessoa clica no próprio nome para baixar a assinatura -->
+    <tr>
+      <td class="px" style="padding:28px 40px 8px 40px;">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+          <tr>
+            <td style="padding:0 0 6px 0; font-family:'Archivo', Arial, Helvetica, sans-serif;">
+              <p style="margin:0; font-size:17px; line-height:22px; font-style:italic; color:#7A0E2A; text-transform:uppercase;"><span style="font-weight:200;">Encontre</span> <span style="font-weight:800;">seu nome</span></p>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:0 0 16px 0; font-family:'Archivo', Arial, Helvetica, sans-serif; font-size:15px; line-height:23px; color:#2E2326;">Clique no seu nome para baixar o arquivo da sua nova assinatura, direto do Google Drive.</td>
+          </tr>
+          <tr>
+            <td>
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                <tr><td class="chip" width="48%" valign="top" style="width:48%; background-color:#FFFBEE; border:1px solid #E6DAB4; border-left:3px solid #7A0E2A;"><a href="https://drive.google.com/uc?export=download&amp;id=1EGv5uKCyReiM5GjCYXcMXsgIi1Vx18Rv" target="_blank" style="display:block; padding:12px 14px; font-family:'Archivo', Arial, Helvetica, sans-serif; text-decoration:none;"><span style="font-size:15px; line-height:20px; font-weight:700; color:#7A0E2A;">Aline Silva</span><br><span style="font-size:12px; line-height:18px; color:#0B4E8A; text-decoration:underline;">Baixar assinatura</span></a></td><td width="4%" style="width:4%; font-size:0; line-height:0;">&nbsp;</td><td class="chip" width="48%" valign="top" style="width:48%; background-color:#FFFBEE; border:1px solid #E6DAB4; border-left:3px solid #7A0E2A;"><a href="https://drive.google.com/uc?export=download&amp;id=1FvBuq9PZF28cSQdLvOTZ18rlepApMeoh" target="_blank" style="display:block; padding:12px 14px; font-family:'Archivo', Arial, Helvetica, sans-serif; text-decoration:none;"><span style="font-size:15px; line-height:20px; font-weight:700; color:#7A0E2A;">Beto Scretas</span><br><span style="font-size:12px; line-height:18px; color:#0B4E8A; text-decoration:underline;">Baixar assinatura</span></a></td></tr>
+                <tr><td colspan="3" height="10" style="height:10px; font-size:0; line-height:0;">&nbsp;</td></tr>
+                <tr><td class="chip" width="48%" valign="top" style="width:48%; background-color:#FFFBEE; border:1px solid #E6DAB4; border-left:3px solid #7A0E2A;"><a href="https://drive.google.com/uc?export=download&amp;id=1Ox02I8FZKm8Lz-e3KaUD5tkccpUZHLNM" target="_blank" style="display:block; padding:12px 14px; font-family:'Archivo', Arial, Helvetica, sans-serif; text-decoration:none;"><span style="font-size:15px; line-height:20px; font-weight:700; color:#7A0E2A;">Camila Aloi</span><br><span style="font-size:12px; line-height:18px; color:#0B4E8A; text-decoration:underline;">Baixar assinatura</span></a></td><td width="4%" style="width:4%; font-size:0; line-height:0;">&nbsp;</td><td class="chip" width="48%" valign="top" style="width:48%; background-color:#FFFBEE; border:1px solid #E6DAB4; border-left:3px solid #7A0E2A;"><a href="https://drive.google.com/uc?export=download&amp;id=1TzNv8vsxelQMS4A33qDVwPYQTweLGVme" target="_blank" style="display:block; padding:12px 14px; font-family:'Archivo', Arial, Helvetica, sans-serif; text-decoration:none;"><span style="font-size:15px; line-height:20px; font-weight:700; color:#7A0E2A;">Carla Duprat</span><br><span style="font-size:12px; line-height:18px; color:#0B4E8A; text-decoration:underline;">Baixar assinatura</span></a></td></tr>
+                <tr><td colspan="3" height="10" style="height:10px; font-size:0; line-height:0;">&nbsp;</td></tr>
+                <tr><td class="chip" width="48%" valign="top" style="width:48%; background-color:#FFFBEE; border:1px solid #E6DAB4; border-left:3px solid #7A0E2A;"><a href="https://drive.google.com/uc?export=download&amp;id=1gvwPZv509wwgbCOJnBrVXmZLc9NEpJhW" target="_blank" style="display:block; padding:12px 14px; font-family:'Archivo', Arial, Helvetica, sans-serif; text-decoration:none;"><span style="font-size:15px; line-height:20px; font-weight:700; color:#7A0E2A;">Carol Kossling</span><br><span style="font-size:12px; line-height:18px; color:#0B4E8A; text-decoration:underline;">Baixar assinatura</span></a></td><td width="4%" style="width:4%; font-size:0; line-height:0;">&nbsp;</td><td class="chip" width="48%" valign="top" style="width:48%; background-color:#FFFBEE; border:1px solid #E6DAB4; border-left:3px solid #7A0E2A;"><a href="https://drive.google.com/uc?export=download&amp;id=1zgBqCPaToB-IH2q5jTDDa55c1kflq6NJ" target="_blank" style="display:block; padding:12px 14px; font-family:'Archivo', Arial, Helvetica, sans-serif; text-decoration:none;"><span style="font-size:15px; line-height:20px; font-weight:700; color:#7A0E2A;">Carol Velasco</span><br><span style="font-size:12px; line-height:18px; color:#0B4E8A; text-decoration:underline;">Baixar assinatura</span></a></td></tr>
+                <tr><td colspan="3" height="10" style="height:10px; font-size:0; line-height:0;">&nbsp;</td></tr>
+                <tr><td class="chip" width="48%" valign="top" style="width:48%; background-color:#FFFBEE; border:1px solid #E6DAB4; border-left:3px solid #7A0E2A;"><a href="https://drive.google.com/uc?export=download&amp;id=1rPKHC7lw2zYe2-ut604fTZxqm9l8hBOE" target="_blank" style="display:block; padding:12px 14px; font-family:'Archivo', Arial, Helvetica, sans-serif; text-decoration:none;"><span style="font-size:15px; line-height:20px; font-weight:700; color:#7A0E2A;">Diogo Quiterio</span><br><span style="font-size:12px; line-height:18px; color:#0B4E8A; text-decoration:underline;">Baixar assinatura</span></a></td><td width="4%" style="width:4%; font-size:0; line-height:0;">&nbsp;</td><td class="chip" width="48%" valign="top" style="width:48%; background-color:#FFFBEE; border:1px solid #E6DAB4; border-left:3px solid #7A0E2A;"><a href="https://drive.google.com/uc?export=download&amp;id=1I-GGSOlQpOIVysRHALkBCUoZ3SOh41WQ" target="_blank" style="display:block; padding:12px 14px; font-family:'Archivo', Arial, Helvetica, sans-serif; text-decoration:none;"><span style="font-size:15px; line-height:20px; font-weight:700; color:#7A0E2A;">Fernanda Bombardi</span><br><span style="font-size:12px; line-height:18px; color:#0B4E8A; text-decoration:underline;">Baixar assinatura</span></a></td></tr>
+                <tr><td colspan="3" height="10" style="height:10px; font-size:0; line-height:0;">&nbsp;</td></tr>
+                <tr><td class="chip" width="48%" valign="top" style="width:48%; background-color:#FFFBEE; border:1px solid #E6DAB4; border-left:3px solid #7A0E2A;"><a href="https://drive.google.com/uc?export=download&amp;id=15Nlku4Ml1c5s91qFwkc2dGRTtDUBj_nw" target="_blank" style="display:block; padding:12px 14px; font-family:'Archivo', Arial, Helvetica, sans-serif; text-decoration:none;"><span style="font-size:15px; line-height:20px; font-weight:700; color:#7A0E2A;">Jhon Xavier</span><br><span style="font-size:12px; line-height:18px; color:#0B4E8A; text-decoration:underline;">Baixar assinatura</span></a></td><td width="4%" style="width:4%; font-size:0; line-height:0;">&nbsp;</td><td class="chip" width="48%" valign="top" style="width:48%; background-color:#FFFBEE; border:1px solid #E6DAB4; border-left:3px solid #7A0E2A;"><a href="https://drive.google.com/uc?export=download&amp;id=15q9j6IH496SQ_Ei7D-tVk-0MqgvbUT__" target="_blank" style="display:block; padding:12px 14px; font-family:'Archivo', Arial, Helvetica, sans-serif; text-decoration:none;"><span style="font-size:15px; line-height:20px; font-weight:700; color:#7A0E2A;">Mariana Brunelli</span><br><span style="font-size:12px; line-height:18px; color:#0B4E8A; text-decoration:underline;">Baixar assinatura</span></a></td></tr>
+                <tr><td colspan="3" height="10" style="height:10px; font-size:0; line-height:0;">&nbsp;</td></tr>
+                <tr><td class="chip" width="48%" valign="top" style="width:48%; background-color:#FFFBEE; border:1px solid #E6DAB4; border-left:3px solid #7A0E2A;"><a href="https://drive.google.com/uc?export=download&amp;id=1huzD4Xm5FF269Jfsa7vXOYF3UiiNpuAS" target="_blank" style="display:block; padding:12px 14px; font-family:'Archivo', Arial, Helvetica, sans-serif; text-decoration:none;"><span style="font-size:15px; line-height:20px; font-weight:700; color:#7A0E2A;">Marina Monteiro</span><br><span style="font-size:12px; line-height:18px; color:#0B4E8A; text-decoration:underline;">Baixar assinatura</span></a></td><td width="4%" style="width:4%; font-size:0; line-height:0;">&nbsp;</td><td class="chip" width="48%" valign="top" style="width:48%; background-color:#FFFBEE; border:1px solid #E6DAB4; border-left:3px solid #7A0E2A;"><a href="https://drive.google.com/uc?export=download&amp;id=1sM7roVeZX3xdVuYTIWTvydna5y2gbIfE" target="_blank" style="display:block; padding:12px 14px; font-family:'Archivo', Arial, Helvetica, sans-serif; text-decoration:none;"><span style="font-size:15px; line-height:20px; font-weight:700; color:#7A0E2A;">Natalia Leles</span><br><span style="font-size:12px; line-height:18px; color:#0B4E8A; text-decoration:underline;">Baixar assinatura</span></a></td></tr>
+                <tr><td colspan="3" height="10" style="height:10px; font-size:0; line-height:0;">&nbsp;</td></tr>
+                <tr><td class="chip" width="48%" valign="top" style="width:48%; background-color:#FFFBEE; border:1px solid #E6DAB4; border-left:3px solid #7A0E2A;"><a href="https://drive.google.com/uc?export=download&amp;id=17Z2UFt4MjRrvMVtrhAs2anFFBVVNiwGY" target="_blank" style="display:block; padding:12px 14px; font-family:'Archivo', Arial, Helvetica, sans-serif; text-decoration:none;"><span style="font-size:15px; line-height:20px; font-weight:700; color:#7A0E2A;">Pedro Rocha</span><br><span style="font-size:12px; line-height:18px; color:#0B4E8A; text-decoration:underline;">Baixar assinatura</span></a></td><td width="4%" style="width:4%; font-size:0; line-height:0;">&nbsp;</td><td class="chip" width="48%" valign="top" style="width:48%; background-color:#FFFBEE; border:1px solid #E6DAB4; border-left:3px solid #7A0E2A;"><a href="https://drive.google.com/uc?export=download&amp;id=1jdymTMZf2DHLWBPEtNxtYIBHMnt5DKJd" target="_blank" style="display:block; padding:12px 14px; font-family:'Archivo', Arial, Helvetica, sans-serif; text-decoration:none;"><span style="font-size:15px; line-height:20px; font-weight:700; color:#7A0E2A;">Vinicius Bastos</span><br><span style="font-size:12px; line-height:18px; color:#0B4E8A; text-decoration:underline;">Baixar assinatura</span></a></td></tr>
+                <tr><td colspan="3" height="10" style="height:10px; font-size:0; line-height:0;">&nbsp;</td></tr>
+                <tr><td class="chip" width="48%" valign="top" style="width:48%; background-color:#FFFBEE; border:1px solid #E6DAB4; border-left:3px solid #7A0E2A;"><a href="https://drive.google.com/uc?export=download&amp;id=1wEqzCXIAhX2TELIB0XEWUKOT34X_Mpkz" target="_blank" style="display:block; padding:12px 14px; font-family:'Archivo', Arial, Helvetica, sans-serif; text-decoration:none;"><span style="font-size:15px; line-height:20px; font-weight:700; color:#7A0E2A;">Vivian Rubia</span><br><span style="font-size:12px; line-height:18px; color:#0B4E8A; text-decoration:underline;">Baixar assinatura</span></a></td><td width="4%" style="width:4%; font-size:0; line-height:0;">&nbsp;</td><td class="chip" width="48%" valign="top" style="width:48%; background-color:#FFFBEE; border:1px solid #E6DAB4; border-left:3px solid #7A0E2A;"><a href="https://drive.google.com/uc?export=download&amp;id=1O7tSzSvIpzYIBxIShB5NwGfn_YTrkTUQ" target="_blank" style="display:block; padding:12px 14px; font-family:'Archivo', Arial, Helvetica, sans-serif; text-decoration:none;"><span style="font-size:15px; line-height:20px; font-weight:700; color:#7A0E2A;">Wilian Valadao</span><br><span style="font-size:12px; line-height:18px; color:#0B4E8A; text-decoration:underline;">Baixar assinatura</span></a></td></tr>
+              </table>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:16px 0 0 0; font-family:'Archivo', Arial, Helvetica, sans-serif; font-size:13px; line-height:20px; color:#6A5B4E;">Não encontrou seu nome? Escreva para <a href="mailto:comunicacao@almasocial.org.br" style="color:#0B4E8A; text-decoration:underline;">comunicacao@almasocial.org.br</a>.</td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+
+    <!-- DESTAQUE: TAMANHO DO ARQUIVO E VISUALIZAÇÃO NO OUTLOOK -->
+    <tr>
+      <td class="px" style="padding:28px 40px 8px 40px;">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#FFFBEE; border-left:4px solid #0B4E8A;">
+          <tr>
+            <td style="padding:22px 24px; font-family:'Archivo', Arial, Helvetica, sans-serif; color:#2E2326;">
+              <p style="margin:0 0 12px 0; font-size:17px; line-height:22px; font-style:italic; color:#0B4E8A; text-transform:uppercase;"><span style="font-weight:200;">Antes de concluir,</span> <span style="font-weight:800;">leia isto</span></p>
+              <p style="margin:0 0 14px 0; font-size:15px; line-height:23px;">O novo arquivo <strong>já está em 500&nbsp;px de largura</strong>, tamanho ajustado para o Outlook. Você não precisa redimensionar nada: é só baixar e usar.</p>
+              <p style="margin:0 0 14px 0; font-size:15px; line-height:23px;">Mesmo assim, a assinatura pode parecer maior ou menor de uma tela para outra. Isso acontece por dois motivos, e <strong>nenhum deles muda o arquivo</strong>:</p>
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                <tr>
+                  <td width="18" valign="top" style="width:18px; padding:4px 0; font-size:15px; line-height:23px; color:#B5A36D; font-weight:800;">&bull;</td>
+                  <td valign="top" style="padding:4px 0; font-family:'Archivo', Arial, Helvetica, sans-serif; font-size:15px; line-height:23px;"><strong>O Outlook tem diferentes visualizações.</strong> O Outlook clássico, o novo Outlook, a versão no navegador e o aplicativo de celular exibem as imagens de formas um pouco diferentes.</td>
+                </tr>
+                <tr>
+                  <td width="18" valign="top" style="width:18px; padding:4px 0; font-size:15px; line-height:23px; color:#B5A36D; font-weight:800;">&bull;</td>
+                  <td valign="top" style="padding:4px 0; font-family:'Archivo', Arial, Helvetica, sans-serif; font-size:15px; line-height:23px;"><strong>Cada máquina tem o seu zoom.</strong> Cada pessoa pode ajustar como vê as mensagens: em 100%, em 10% ou em outro valor. Se o zoom estiver diferente de 100%, a assinatura vai parecer maior ou menor, mas o arquivo continua o mesmo.</td>
+                </tr>
+              </table>
+              <p style="margin:14px 0 0 0; font-size:15px; line-height:23px; color:#6A5B4E;"><strong style="color:#2E2326;">Dica:</strong> para ver a assinatura no tamanho real, deixe o zoom do Outlook em 100%. No Outlook para computador, o controle de zoom fica no canto inferior direito da janela.</p>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+
+    <!-- FECHAMENTO DA AVA -->
+    <tr>
+      <td class="px" style="padding:24px 40px 36px 40px; font-family:'Archivo', Arial, Helvetica, sans-serif; color:#2E2326; font-size:15px; line-height:24px;">
+        <p style="margin:0 0 14px 0;">Obrigada pela compreensão e por ajudar a levar a nova marca para cada mensagem que sai do Instituto Alma Social.</p>
+        <p style="margin:0 0 14px 0;">Se tiver qualquer dúvida, é só falar com o time de Comunicação pelo e-mail <a href="mailto:comunicacao@almasocial.org.br" style="color:#0B4E8A; font-weight:700; text-decoration:underline;">comunicacao@almasocial.org.br</a>.</p>
+        <p style="margin:0;">Um abraço,<br><strong style="color:#7A0E2A;">Ava</strong></p>
+      </td>
+    </tr>
+
+    <!-- FAIXA VINHO DE FECHAMENTO COM SLOGAN -->
+    <tr>
+      <td align="center" bgcolor="#7A0E2A" style="background-color:#7A0E2A; padding:26px 30px;">
+        <p class="slogan" style="margin:0; font-family:'Archivo', Arial, Helvetica, sans-serif; font-size:15px; line-height:21px; color:#FEF7DD; font-style:italic; text-transform:uppercase; letter-spacing:0.5px;">
+          <span style="font-weight:200;">A </span><span style="font-weight:800;">potência</span><span style="font-weight:200;"> do </span><span style="font-weight:800;">agir coletivo</span><br>
+          <span style="font-weight:200;">para transformar o Brasil</span>
+        </p>
+      </td>
+    </tr>
+
+  </table>
+  <!--[if mso]></td></tr></table><![endif]-->
+
+</td></tr>
+</table>
+</body>
+</html>
