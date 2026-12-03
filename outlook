@@ -94,8 +94,34 @@
         <tr>
           <td style="background-color:#BCA16A; height:4px; line-height:4px; font-size:4px;">&nbsp;</td>
         </tr>
+        <!-- TRANSIÇÃO DE MARCA: logo ICE -> logo Instituto Alma Social
+             PENDENTE: suba as duas imagens no RD (logo-ice-branco.png e logo-instituto-alma-social-creme.png)
+             e troque o src abaixo pelo endereço completo que o RD gerar (https://...). -->
         <tr>
-          <td style="padding:24px 26px; font-family:Arial, Helvetica, sans-serif; color:#FFFFFF;">
+          <td align="center" style="padding:26px 12px 4px 12px;">
+            <table role="presentation" cellpadding="0" cellspacing="0" border="0" align="center">
+              <tr>
+                <td align="center" valign="middle" style="padding:0 6px;">
+                  <img src="logo-ice-branco.png" width="64" alt="ICE" style="display:block; width:64px; height:auto; border:0; font-family:Arial, Helvetica, sans-serif; font-size:22px; font-weight:bold; color:#FFFFFF;">
+                </td>
+                <td align="center" valign="middle" style="padding:0 10px; font-family:Arial, Helvetica, sans-serif; font-size:24px; line-height:26px; color:#BCA16A; font-weight:bold;">&rarr;</td>
+                <td align="center" valign="middle" style="padding:0 6px;">
+                  <img src="logo-instituto-alma-social-creme.png" width="150" alt="Instituto Alma Social" style="display:block; width:150px; height:auto; border:0; font-family:Arial, Helvetica, sans-serif; font-size:18px; font-weight:bold; color:#FCF6DC;">
+                </td>
+              </tr>
+              <tr>
+                <td align="center" style="padding:8px 6px 0 6px; font-family:Arial, Helvetica, sans-serif; font-size:11px; line-height:14px; letter-spacing:1.5px; text-transform:uppercase; color:#E9D6A8;">Antes</td>
+                <td>&nbsp;</td>
+                <td align="center" style="padding:8px 6px 0 6px; font-family:Arial, Helvetica, sans-serif; font-size:11px; line-height:14px; letter-spacing:1.5px; text-transform:uppercase; color:#E9D6A8;">Agora</td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td style="padding:0 26px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td style="border-top:1px solid #9C3A4E; font-size:1px; line-height:1px; padding-top:18px;">&nbsp;</td></tr></table></td>
+        </tr>
+        <tr>
+          <td style="padding:6px 26px 24px 26px; font-family:Arial, Helvetica, sans-serif; color:#FFFFFF;">
             <p style="margin:0 0 6px 0; font-size:12px; line-height:16px; letter-spacing:1.5px; text-transform:uppercase; color:#E9D6A8; font-weight:bold;">Mudanças no ICE</p>
             <p style="margin:0 0 14px 0; font-size:22px; line-height:28px; font-weight:bold; color:#FFFFFF;">A partir de agora, somos o Instituto Alma Social.</p>
             <p style="margin:0 0 12px 0; font-size:15px; line-height:23px; color:#FBEFF1;">Essa mudança reflete a essência da organização que somos, e que tem na inovação social seu ponto de partida. Uma organização que, de tempos em tempos, refaz seu planejamento estratégico para responder a uma pergunta: como aumentar nossa efetividade e gerar transformações cada vez mais sistêmicas, à altura dos desafios complexos do nosso tempo?</p>
