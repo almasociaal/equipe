@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="x-apple-disable-message-reformatting">
+<title>Newsletter Rede Academia ICE · Dezembro 2026</title>
+<!--
+  NEWSLETTER REDE ACADEMIA ICE · DEZEMBRO 2026
+  Feito para importar no RD Station Marketing (Criar e-mail > importar HTML).
+  Largura 600px, layout em tabelas e estilos inline (compatível com Gmail e Outlook).
+
+  ANTES DE ENVIAR, PROCURE POR "PENDENTE" NESTE CÓDIGO: são os pontos que ainda dependem de informação.
+-->
+<style>
+  body { margin:0; padding:0; }
+  a { color:#0068A5; }
+  table { border-collapse:collapse; }
+  img { border:0; display:block; }
+  @media only screen and (max-width:620px) {
+    .wrap { width:100% !important; }
+    .px { padding-left:20px !important; padding-right:20px !important; }
+    .h1 { font-size:26px !important; line-height:32px !important; }
+    .stack { display:block !important; width:100% !important; }
+    .stack-gap { padding-top:12px !important; padding-left:0 !important; }
+    .btn a { display:block !important; }
+  }
+</style>
+</head>
+<body style="margin:0; padding:0; background-color:#EEF1F3;">
+
+<!-- PRÉ-CABEÇALHO: texto que aparece ao lado do assunto na caixa de entrada -->
+<div style="display:none; max-height:0; overflow:hidden; mso-hide:all; font-size:1px; line-height:1px; color:#EEF1F3;">
+  O ICE agora é Instituto Alma Social, a agenda das Jornadas 2027 e o balanço de um ano de rede.&#8199;&#847;&#8199;&#847;&#8199;&#847;&#8199;&#847;&#8199;&#847;&#8199;&#847;&#8199;&#847;&#8199;&#847;&#8199;&#847;&#8199;&#847;&#8199;&#847;&#8199;&#847;
+</div>
+
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#EEF1F3;">
+<tr><td align="center" style="padding:24px 10px;">
+
+<table role="presentation" class="wrap" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px; max-width:600px; background-color:#FFFFFF;">
+
+  <!-- ========== CABEÇALHO ========== -->
+  <tr>
+    <td style="background-color:#119383; height:6px; line-height:6px; font-size:6px;">&nbsp;</td>
+  </tr>
+  <tr>
+    <td class="px" style="background-color:#0068A5; padding:36px 40px 34px 40px; font-family:Arial, Helvetica, sans-serif;">
+      <p style="margin:0 0 14px 0; font-size:12px; line-height:16px; letter-spacing:2px; text-transform:uppercase; color:#CFE4F2; font-weight:bold;">Newsletter Rede Academia ICE &nbsp;·&nbsp; Dezembro 2026</p>
+      <h1 class="h1" style="margin:0; font-size:30px; line-height:36px; color:#FFFFFF; font-weight:bold;">Um ano de produção, disseminação e inovação</h1>
+    </td>
+  </tr>
+
+  <!-- ========== BOAS-VINDAS ========== -->
+  <tr>
+    <td class="px" style="padding:30px 40px 6px 40px; font-family:Arial, Helvetica, sans-serif; color:#1F2933;">
+      <p style="margin:0 0 12px 0; font-size:16px; line-height:24px; font-weight:bold;">Prezados membros da Rede Academia ICE,</p>
+      <p style="margin:0 0 12px 0; font-size:15px; line-height:23px;">Você está recebendo a Newsletter Academia ICE 2026! Um espaço dedicado à reflexão e à discussão sobre os negócios de impacto no âmbito acadêmico. Nosso objetivo é promover a troca de conhecimentos, fortalecer redes de colaboração e fomentar pesquisas que contribuam para soluções inovadoras e transformadoras na sociedade.</p>
+      <p style="margin:0; font-size:15px; line-height:23px;">Contamos com sua participação para, juntos, avançarmos na construção de um futuro mais sustentável e justo. <strong>Boa leitura!</strong></p>
+    </td>
+  </tr>
+
+  <!-- ========== NESTA EDIÇÃO (sumário) ========== -->
+  <tr>
+    <td class="px" style="padding:22px 40px 8px 40px;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#F4F7F9; border-left:4px solid #119383;">
+        <tr>
+          <td style="padding:16px 20px; font-family:Arial, Helvetica, sans-serif; color:#1F2933;">
+            <p style="margin:0 0 8px 0; font-size:12px; line-height:16px; letter-spacing:1.5px; text-transform:uppercase; color:#0B6E62; font-weight:bold;">Nesta edição</p>
+            <p style="margin:0; font-size:14px; line-height:22px;">
+              &#9656;&nbsp; O ICE agora é <strong>Instituto Alma Social</strong><br>
+              &#9656;&nbsp; <strong>Jornadas de Ensino 2027</strong>: inscrições com as multiplicadoras<br>
+              &#9656;&nbsp; <strong>Muito Além do Lucro</strong> em sala de aula e o <strong>Guia de Extensão</strong><br>
+              &#9656;&nbsp; <strong>Mapa da Rede</strong>, vozes dos professores e dicas de podcast
+            </p>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+
+  <!-- ========== CARTA DE ABERTURA ========== -->
+  <tr>
+    <td class="px" style="padding:30px 40px 0 40px; font-family:Arial, Helvetica, sans-serif; color:#1F2933;">
+      <p style="margin:0 0 14px 0; font-size:15px; line-height:23px;">Querida comunidade da Rede Academia ICE,</p>
+      <p style="margin:0 0 14px 0; font-size:15px; line-height:23px;">Fechamos esse ano com uma news que traz o legado do trabalho conjunto da Rede Academia ICE para que conexões e parcerias se ampliem cada vez mais! Boa descoberta!</p>
+    </td>
+  </tr>
+
+  <!-- DESTAQUE: mudança de nome (cores do Instituto Alma Social) -->
+  <tr>
+    <td class="px" style="padding:10px 40px 10px 40px;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#80172C;">
+        <tr>
+          <td style="background-color:#BCA16A; height:4px; line-height:4px; font-size:4px;">&nbsp;</td>
+        </tr>
+        <tr>
+          <td style="padding:24px 26px; font-family:Arial, Helvetica, sans-serif; color:#FFFFFF;">
+            <p style="margin:0 0 6px 0; font-size:12px; line-height:16px; letter-spacing:1.5px; text-transform:uppercase; color:#E9D6A8; font-weight:bold;">Mudanças no ICE</p>
+            <p style="margin:0 0 14px 0; font-size:22px; line-height:28px; font-weight:bold; color:#FFFFFF;">A partir de agora, somos o Instituto Alma Social.</p>
+            <p style="margin:0 0 12px 0; font-size:15px; line-height:23px; color:#FBEFF1;">Essa mudança reflete a essência da organização que somos, e que tem na inovação social seu ponto de partida. Uma organização que, de tempos em tempos, refaz seu planejamento estratégico para responder a uma pergunta: como aumentar nossa efetividade e gerar transformações cada vez mais sistêmicas, à altura dos desafios complexos do nosso tempo?</p>
+            <p style="margin:0 0 12px 0; font-size:15px; line-height:23px; color:#FBEFF1;">Olhar &ldquo;da porta pra dentro&rdquo; e rever rotas fortalece a nossa atuação, porque inovar também é isso; e o Instituto Alma Social é a nossa resposta.</p>
+            <p style="margin:0; font-size:15px; line-height:23px; color:#FFFFFF; font-weight:bold;">Estamos muito felizes com essa nova etapa!</p>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="px" style="padding:20px 40px 0 40px; font-family:Arial, Helvetica, sans-serif; color:#1F2933;">
+      <p style="margin:0 0 14px 0; font-size:15px; line-height:23px;">Desde o 10º Encontro Nacional, em 2025, temos seguido um direcionamento estratégico de <strong>fortalecer a autonomia e o protagonismo da Rede Academia ICE</strong>, compartilhando entre seus integrantes a responsabilidade e o compromisso coletivo de mantê-la ativa, conectada e relevante.</p>
+      <p style="margin:0 0 14px 0; font-size:15px; line-height:23px;">A disponibilização das Jornadas de Ensino Regional, do Guia de Extensão com Intencionalidade de Impacto, da metodologia de trabalho com o filme Muito Além do Lucro e dos webinários é uma expressão concreta desse movimento, oferecendo conhecimentos, ferramentas e metodologias que podem ser apropriados e multiplicados pelos integrantes da rede.</p>
+      <p style="margin:0 0 14px 0; font-size:15px; line-height:23px;">Ao mesmo tempo, o Mapa da Rede, o grupo de WhatsApp e a atuação dos articuladores e pontos focais das Universidades+Engajadas fortalecem os espaços de conexão, troca e colaboração, criando oportunidades para que novas iniciativas surjam a partir dos interesses da própria rede.</p>
+    </td>
+  </tr>
+
+  <!-- Citação de destaque -->
+  <tr>
+    <td class="px" style="padding:6px 40px 6px 40px;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+        <tr>
+          <td style="border-left:4px solid #0068A5; padding:4px 0 4px 18px; font-family:Georgia, 'Times New Roman', serif; font-size:19px; line-height:28px; color:#0068A5; font-style:italic;">
+            Em 2027, seguiremos fortalecendo esse caminho, reconhecendo que o maior legado desses 14 anos de trajetória está nas conexões, nas trocas e na capacidade de mobilização dos professores de todo o Brasil.
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+
+  <!-- Convite em lista -->
+  <tr>
+    <td class="px" style="padding:20px 40px 0 40px; font-family:Arial, Helvetica, sans-serif; color:#1F2933;">
+      <p style="margin:0 0 12px 0; font-size:15px; line-height:23px;">E queremos convidar você a fazer parte ativa desse movimento:</p>
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#E8F5F3;">
+        <tr>
+          <td style="padding:16px 20px; font-family:Arial, Helvetica, sans-serif; font-size:15px; line-height:26px; color:#1F2933;">
+            <span style="color:#0B6E62; font-weight:bold;">&#10003;</span>&nbsp; utilize e compartilhe os materiais<br>
+            <span style="color:#0B6E62; font-weight:bold;">&#10003;</span>&nbsp; participe dos espaços de troca<br>
+            <span style="color:#0B6E62; font-weight:bold;">&#10003;</span>&nbsp; conecte-se com outros professores<br>
+            <span style="color:#0B6E62; font-weight:bold;">&#10003;</span>&nbsp; proponha iniciativas<br>
+            <span style="color:#0B6E62; font-weight:bold;">&#10003;</span>&nbsp; mobilize novas parcerias
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="px" style="padding:20px 40px 0 40px; font-family:Arial, Helvetica, sans-serif; color:#1F2933;">
+      <p style="margin:0 0 14px 0; font-size:15px; line-height:23px;">Temos muito orgulho do que construímos ao longo desses anos e queremos seguir contando com vocês para dar vida às conexões, ideias e iniciativas que fazem dessa rede um espaço tão especial.</p>
+      <p style="margin:0 0 14px 0; font-size:15px; line-height:23px;">Em março, voltarei para compartilhar mais detalhes sobre os próximos passos do Programa Academia ICE. Até lá, seguimos juntos e de portas abertas para conversar.</p>
+      <p style="margin:0 0 6px 0; font-size:15px; line-height:23px;"><strong>Obrigada por fazerem parte dessa história. Seguimos juntos!</strong></p>
+      <!-- PENDENTE: assinatura da carta (o texto está em 1ª pessoa: "voltarei"). Preencha nome e cargo ou apague a linha abaixo. -->
+      <p style="margin:0; font-size:14px; line-height:20px; color:#5A6670;">[PENDENTE: Nome · Cargo]</p>
+    </td>
+  </tr>
+
+  <!-- ========== DESTAQUES ========== -->
+  <tr>
+    <td class="px" style="padding:40px 40px 6px 40px; font-family:Arial, Helvetica, sans-serif;">
+      <table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>
+        <td style="background-color:#119383; padding:6px 12px; font-size:12px; line-height:14px; letter-spacing:2px; color:#FFFFFF; font-weight:bold; text-transform:uppercase;">Destaques</td>
+      </tr></table>
+    </td>
+  </tr>
+
+  <!-- Destaque 1: Jornadas -->
+  <tr>
+    <td class="px" style="padding:18px 40px 0 40px; font-family:Arial, Helvetica, sans-serif; color:#1F2933;">
+      <p style="margin:0 0 4px 0; font-size:13px; line-height:16px; color:#0B6E62; font-weight:bold;">01</p>
+      <h2 style="margin:0 0 10px 0; font-size:21px; line-height:27px; color:#0068A5;">Jornadas de Ensino Regional</h2>
+      <p style="margin:0 0 14px 0;"><span style="display:inline-block; background-color:#E6F0F7; color:#004E7C; font-size:13px; line-height:18px; padding:5px 10px; font-weight:bold;">Fevereiro a junho de 2027 &nbsp;·&nbsp; 4 docentes da Rede</span></p>
+      <p style="margin:0 0 12px 0; font-size:15px; line-height:23px;">As Jornadas de Ensino Regionais, que acontecem desde 2020, são uma iniciativa de formação voltada a docentes do ensino superior que amplia o repertório didático e metodológico para integrar os temas de negócios de impacto socioambiental às disciplinas, cursos e atividades de graduação e pós-graduação.</p>
+      <p style="margin:0 0 12px 0; font-size:15px; line-height:23px;">Em 2027, as jornadas acontecerão entre fevereiro e junho e serão ministradas por 4 docentes da Rede Academia ICE.</p>
+      <p style="margin:0 0 12px 0; font-size:15px; line-height:23px;"><strong>Caso tenha interesse</strong> ou queira indicar para sua universidade ou para algum outro professor, entre em contato direto com a multiplicadora das distintas regiões:</p>
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border:1px solid #D9E2E8;">
+        <tr>
+          <td style="padding:12px 16px; border-bottom:1px solid #D9E2E8; font-family:Arial, Helvetica, sans-serif; font-size:14px; line-height:20px; color:#1F2933;"><strong>Daniela Gaspar</strong> &nbsp;<span style="color:#5A6670;">CESUPA</span><br><a href="mailto:daniela.gaspar@prof.cesupa.br" style="color:#0068A5;">daniela.gaspar@prof.cesupa.br</a></td>
+        </tr>
+        <tr>
+          <td style="padding:12px 16px; border-bottom:1px solid #D9E2E8; font-family:Arial, Helvetica, sans-serif; font-size:14px; line-height:20px; color:#1F2933;"><strong>Flávia Oliveira</strong> &nbsp;<span style="color:#5A6670;">IFPR</span><br><a href="mailto:flavia.oliveira@ifpr.edu.br" style="color:#0068A5;">flavia.oliveira@ifpr.edu.br</a></td>
+        </tr>
+        <tr>
+          <td style="padding:12px 16px; border-bottom:1px solid #D9E2E8; font-family:Arial, Helvetica, sans-serif; font-size:14px; line-height:20px; color:#1F2933;"><strong>Gabriela Ferreira</strong> &nbsp;<span style="color:#5A6670;">PUCRS</span><br><a href="mailto:gcferreira@pucrs.br" style="color:#0068A5;">gcferreira@pucrs.br</a></td>
+        </tr>
+        <tr>
+          <td style="padding:12px 16px; font-family:Arial, Helvetica, sans-serif; font-size:14px; line-height:20px; color:#1F2933;"><strong>Josimeire Gomes</strong> &nbsp;<span style="color:#5A6670;">UFC</span><br><a href="mailto:josi.ufc@ufc.br" style="color:#0068A5;">josi.ufc@ufc.br</a></td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+
+  <tr><td class="px" style="padding:30px 40px 0 40px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td style="border-top:1px solid #D9E2E8; font-size:1px; line-height:1px;">&nbsp;</td></tr></table></td></tr>
+
+  <!-- Destaque 2: Muito Além do Lucro -->
+  <tr>
+    <td class="px" style="padding:24px 40px 0 40px; font-family:Arial, Helvetica, sans-serif; color:#1F2933;">
+      <p style="margin:0 0 4px 0; font-size:13px; line-height:16px; color:#0B6E62; font-weight:bold;">02</p>
+      <h2 style="margin:0 0 14px 0; font-size:21px; line-height:27px; color:#0068A5;">15 professores trabalharam o filme &ldquo;Muito Além do Lucro&rdquo; em sala de aula</h2>
+      <p style="margin:0 0 12px 0; font-size:15px; line-height:23px;">Professores da Rede Academia trabalharam de diversas formas o conteúdo do filme da cineasta Mara Mourão, diretora e roteirista brasileira, produtora de dois filmes com a nossa temática: <em>Quem se importa</em> e <em>Muito Além do Lucro</em>.</p>
+      <p style="margin:0 0 14px 0; font-size:15px; line-height:23px;">Também foi disponibilizado material didático com sugestões de roteiro de trabalho, atividades e reflexões relacionadas para reflexão sobre economia de impacto, propósito dos negócios e transformação social.</p>
+      <p style="margin:0 0 8px 0; font-size:14px; line-height:20px; color:#5A6670;">Os temas que geraram maiores discussões foram:</p>
+      <p style="margin:0 0 6px 0; font-size:0; line-height:0;">
+        <span style="display:inline-block; margin:0 6px 8px 0; background-color:#E8F5F3; color:#0B6E62; font-family:Arial, Helvetica, sans-serif; font-size:13px; line-height:18px; padding:6px 12px; font-weight:bold;">Sistema B e B Corps</span>
+        <span style="display:inline-block; margin:0 6px 8px 0; background-color:#E8F5F3; color:#0B6E62; font-family:Arial, Helvetica, sans-serif; font-size:13px; line-height:18px; padding:6px 12px; font-weight:bold;">ESG</span>
+        <span style="display:inline-block; margin:0 6px 8px 0; background-color:#E8F5F3; color:#0B6E62; font-family:Arial, Helvetica, sans-serif; font-size:13px; line-height:18px; padding:6px 12px; font-weight:bold;">Bancos éticos</span>
+        <span style="display:inline-block; margin:0 6px 8px 0; background-color:#E8F5F3; color:#0B6E62; font-family:Arial, Helvetica, sans-serif; font-size:13px; line-height:18px; padding:6px 12px; font-weight:bold;">Greenwashing na Amazônia</span>
+      </p>
+      <!-- PENDENTE: link do post no Instagram. Troque PENDENTE-LINK-INSTAGRAM pelo endereço completo (https://www.instagram.com/p/...). -->
+      <table role="presentation" cellpadding="0" cellspacing="0" border="0" class="btn" style="margin-top:6px;">
+        <tr><td align="center" bgcolor="#0068A5" style="border-radius:4px;">
+          <a href="PENDENTE-LINK-INSTAGRAM" target="_blank" style="display:inline-block; padding:12px 24px; font-family:Arial, Helvetica, sans-serif; font-size:15px; line-height:18px; color:#FFFFFF; text-decoration:none; font-weight:bold; border-radius:4px;">Confira no Instagram &rarr;</a>
+        </td></tr>
+      </table>
+    </td>
+  </tr>
+
+  <tr><td class="px" style="padding:30px 40px 0 40px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td style="border-top:1px solid #D9E2E8; font-size:1px; line-height:1px;">&nbsp;</td></tr></table></td></tr>
+
+  <!-- Destaque 3: Guia de Extensão -->
+  <tr>
+    <td class="px" style="padding:24px 40px 0 40px; font-family:Arial, Helvetica, sans-serif; color:#1F2933;">
+      <p style="margin:0 0 4px 0; font-size:13px; line-height:16px; color:#0B6E62; font-weight:bold;">03</p>
+      <h2 style="margin:0 0 6px 0; font-size:21px; line-height:27px; color:#0068A5;">Lançamentos regionais do Guia de Extensão</h2>
+      <p style="margin:0 0 14px 0; font-size:15px; line-height:22px; color:#5A6670; font-style:italic;">&ldquo;Caminhos para uma Extensão com Intencionalidade de Impacto: desafios e perspectivas nas universidades brasileiras&rdquo;</p>
+      <p style="margin:0 0 10px 0; font-size:15px; line-height:23px;"><strong>Seis lançamentos regionais</strong> aconteceram nas cidades da Coalizão pelo Impacto:</p>
+      <p style="margin:0 0 8px 0; font-size:0; line-height:0;">
+        <span style="display:inline-block; margin:0 6px 8px 0; border:1px solid #0068A5; color:#0068A5; font-family:Arial, Helvetica, sans-serif; font-size:13px; line-height:18px; padding:5px 11px; font-weight:bold;">Belém</span>
+        <span style="display:inline-block; margin:0 6px 8px 0; border:1px solid #0068A5; color:#0068A5; font-family:Arial, Helvetica, sans-serif; font-size:13px; line-height:18px; padding:5px 11px; font-weight:bold;">Brasília</span>
+        <span style="display:inline-block; margin:0 6px 8px 0; border:1px solid #0068A5; color:#0068A5; font-family:Arial, Helvetica, sans-serif; font-size:13px; line-height:18px; padding:5px 11px; font-weight:bold;">Paranaguá</span>
+        <span style="display:inline-block; margin:0 6px 8px 0; border:1px solid #0068A5; color:#0068A5; font-family:Arial, Helvetica, sans-serif; font-size:13px; line-height:18px; padding:5px 11px; font-weight:bold;">Fortaleza</span>
+        <span style="display:inline-block; margin:0 6px 8px 0; border:1px solid #0068A5; color:#0068A5; font-family:Arial, Helvetica, sans-serif; font-size:13px; line-height:18px; padding:5px 11px; font-weight:bold;">Campinas</span>
+        <span style="display:inline-block; margin:0 6px 8px 0; border:1px solid #0068A5; color:#0068A5; font-family:Arial, Helvetica, sans-serif; font-size:13px; line-height:18px; padding:5px 11px; font-weight:bold;">Porto Alegre</span>
+      </p>
+      <p style="margin:0 0 16px 0; font-size:15px; line-height:23px;">A participação de reitores, pró-reitores de extensão, professores, órgãos públicos, setor privado, ENACTUS, representantes de NITs e profissionais da inovação coloca luz nas práticas extensionistas como promotoras dessa articulação entre distintos atores, especialidades e saberes, expandindo a extensão para sua potente pluralidade territorial.</p>
+      <!-- PENDENTE: confirmar o link do Guia. Este é o PDF usado na edição anterior (hospedado no servidor do editor antigo). -->
+      <table role="presentation" cellpadding="0" cellspacing="0" border="0" class="btn">
+        <tr><td align="center" bgcolor="#0068A5" style="border-radius:4px;">
+          <a href="https://email-editor-production.s3.amazonaws.com/images/369019/Guia-de-Extensao-Rede-Academia-ICE.pdf" target="_blank" style="display:inline-block; padding:12px 24px; font-family:Arial, Helvetica, sans-serif; font-size:15px; line-height:18px; color:#FFFFFF; text-decoration:none; font-weight:bold; border-radius:4px;">Baixar o Guia (PDF) &darr;</a>
+        </td></tr>
+      </table>
+    </td>
+  </tr>
+
+  <!-- ========== NO RADAR ========== -->
+  <tr>
+    <td class="px" style="padding:44px 40px 6px 40px; font-family:Arial, Helvetica, sans-serif;">
+      <table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>
+        <td style="background-color:#119383; padding:6px 12px; font-size:12px; line-height:14px; letter-spacing:2px; color:#FFFFFF; font-weight:bold; text-transform:uppercase;">No radar</td>
+      </tr></table>
+    </td>
+  </tr>
+
+  <!--
+  PENDENTE: item "Professores da Rede Academia ICE no xxxxx" (falta nome do evento, texto, fotos e link).
+  O bloco está pronto e desligado. Para usar: preencha os colchetes e apague as linhas "INÍCIO/FIM DO BLOCO DESLIGADO".
+  ===== INÍCIO DO BLOCO DESLIGADO =====
+  <tr>
+    <td class="px" style="padding:18px 40px 0 40px; font-family:Arial, Helvetica, sans-serif; color:#1F2933;">
+      <h2 style="margin:0 0 10px 0; font-size:21px; line-height:27px; color:#0068A5;">Professores da Rede Academia ICE no [NOME DO EVENTO]</h2>
+      <p style="margin:0 0 16px 0; font-size:15px; line-height:23px;">Professores da Rede Academia ICE participaram da [TEXTO].</p>
+      <table role="presentation" cellpadding="0" cellspacing="0" border="0" class="btn">
+        <tr><td align="center" bgcolor="#0068A5" style="border-radius:4px;">
+          <a href="[LINK]" target="_blank" style="display:inline-block; padding:12px 24px; font-family:Arial, Helvetica, sans-serif; font-size:15px; line-height:18px; color:#FFFFFF; text-decoration:none; font-weight:bold; border-radius:4px;">Confira &rarr;</a>
+        </td></tr>
+      </table>
+    </td>
+  </tr>
+  ===== FIM DO BLOCO DESLIGADO =====
+  -->
+
+  <!-- Mapa da Rede -->
+  <tr>
+    <td class="px" style="padding:18px 40px 0 40px; font-family:Arial, Helvetica, sans-serif; color:#1F2933;">
+      <h2 style="margin:0 0 12px 0; font-size:21px; line-height:27px; color:#0068A5;">Mapa da Rede Academia ICE</h2>
+      <p style="margin:0 0 12px 0; font-size:15px; line-height:23px;">O Mapa da Rede Academia ICE é uma plataforma que conecta professores e universidades, membros da Rede Academia ICE. Trata-se de um hub da inteligência coletiva dos professores que refletem sobre economia de impacto, voltado ao empreendedorismo socioambiental.</p>
+      <p style="margin:0 0 16px 0; font-size:15px; line-height:23px;">Com <strong>integração automática aos perfis do CV Lattes</strong>, a ferramenta revela, organiza e dá visibilidade às iniciativas nas áreas de ensino, pesquisa e extensão que estão moldando o futuro. Mais do que um diretório, é um espelho vivo da nossa comunidade acadêmica e um espaço onde professores podem se achar, se encontrar e produzir juntos.</p>
+    </td>
+  </tr>
+  <tr>
+    <td class="px" style="padding:0 40px;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#0068A5;">
+        <tr>
+          <td align="center" style="padding:22px 24px; font-family:Georgia, 'Times New Roman', serif; font-size:22px; line-height:30px; color:#FFFFFF; font-style:italic;">&ldquo;É a Rede espelhando a própria Rede&rdquo;</td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr>
+    <td class="px" style="padding:16px 40px 0 40px; font-family:Arial, Helvetica, sans-serif; color:#1F2933;">
+      <p style="margin:0 0 12px 0; font-size:15px; line-height:23px;">Ao conectar talentos, aproximar agendas e estimular a colaboração, a plataforma convida docentes a se acharem refletindo, pesquisando e implementando práticas que posicionam a universidade como uma poderosa força de propulsão da economia de impacto.</p>
+      <p style="margin:0 0 16px 0; font-size:15px; line-height:23px;">Tudo isso para fomentar a transformação da nossa sociedade por meio da formação de jovens capazes de mudar o rumo das coisas, gerando, de forma intencional, bem-estar humano e transformação ambiental.</p>
+      <table role="presentation" cellpadding="0" cellspacing="0" border="0" class="btn">
+        <tr><td align="center" bgcolor="#0068A5" style="border-radius:4px;">
+          <a href="https://iceshinyapp.shinyapps.io/ICE_mapa_da_rede/" target="_blank" style="display:inline-block; padding:12px 24px; font-family:Arial, Helvetica, sans-serif; font-size:15px; line-height:18px; color:#FFFFFF; text-decoration:none; font-weight:bold; border-radius:4px;">Acesse o Mapa da Rede &rarr;</a>
+        </td></tr>
+      </table>
+    </td>
+  </tr>
+
+  <!-- ========== VOZES DOS PROFESSORES ========== -->
+  <tr>
+    <td class="px" style="padding:44px 40px 6px 40px; font-family:Arial, Helvetica, sans-serif;">
+      <table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>
+        <td style="background-color:#119383; padding:6px 12px; font-size:12px; line-height:14px; letter-spacing:2px; color:#FFFFFF; font-weight:bold; text-transform:uppercase;">Vozes dos professores</td>
+      </tr></table>
+    </td>
+  </tr>
+  <tr>
+    <td class="px" style="padding:14px 40px 0 40px; font-family:Arial, Helvetica, sans-serif; color:#1F2933;">
+      <p style="margin:0 0 16px 0; font-size:15px; line-height:23px;">Convidamos professores da Rede para responderem algumas perguntas. Confira as respostas!</p>
+
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#F4F7F9; margin-bottom:12px;">
+        <tr><td style="padding:18px 20px; font-family:Arial, Helvetica, sans-serif;">
+          <p style="margin:0 0 8px 0; font-size:14px; line-height:20px; color:#0B6E62; font-weight:bold;">Que desafio sua universidade enfrenta ao trabalhar o tema da economia de impacto?</p>
+          <p style="margin:0; font-family:Georgia, 'Times New Roman', serif; font-size:16px; line-height:24px; color:#1F2933; font-style:italic;">&ldquo;Falta de conhecimento do tema de impacto socioambiental positivo nas Pró-reitorias de Pesquisa e na de Extensão, é preciso conectar as áreas e seus professores.&rdquo;</p>
+          <!-- PENDENTE: autoria. Ex.: <p style="margin:8px 0 0 0; font-family:Arial, Helvetica, sans-serif; font-size:13px; color:#5A6670;">— Prof(a). Nome, Universidade</p> -->
+        </td></tr>
+      </table>
+
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#F4F7F9; margin-bottom:12px;">
+        <tr><td style="padding:18px 20px; font-family:Arial, Helvetica, sans-serif;">
+          <!-- PENDENTE: a pergunta veio incompleta no roteiro ("...atuar nessa"). Completei com "agenda"; confirme. -->
+          <p style="margin:0 0 8px 0; font-size:14px; line-height:20px; color:#0B6E62; font-weight:bold;">Que prática você recomenda para outros docentes que queiram atuar nessa agenda?</p>
+          <p style="margin:0; font-family:Georgia, 'Times New Roman', serif; font-size:16px; line-height:24px; color:#1F2933; font-style:italic;">&ldquo;Atualmente nós alteramos o Projeto Pedagógico do Curso para contemplar NIS e trabalhar na extensão, o que nos rendeu diversos projetos que atualmente estão em captação de recursos para saírem do papel.&rdquo;</p>
+          <!-- PENDENTE: autoria -->
+        </td></tr>
+      </table>
+
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#F4F7F9;">
+        <tr><td style="padding:18px 20px; font-family:Arial, Helvetica, sans-serif;">
+          <p style="margin:0 0 8px 0; font-size:14px; line-height:20px; color:#0B6E62; font-weight:bold;">Que futuro você imagina para a agenda de impacto positivo no ensino superior?</p>
+          <p style="margin:0; font-family:Georgia, 'Times New Roman', serif; font-size:16px; line-height:24px; color:#1F2933; font-style:italic;">&ldquo;Eu imagino um futuro em que possa contemplar conteúdos significativos, práticos, envolvendo uma agenda de impacto positivo no ensino superior. Incluindo a curricularização da extensão, de maneira que a Universidade possa contribuir para a solução de problemas reais da sua comunidade.&rdquo;</p>
+          <!-- PENDENTE: autoria -->
+        </td></tr>
+      </table>
+    </td>
+  </tr>
+
+  <!-- ========== CONEXÕES NA REDE ========== -->
+  <tr>
+    <td class="px" style="padding:44px 40px 0 40px;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#E8F5F3; border-top:4px solid #119383;">
+        <tr><td style="padding:26px 26px 28px 26px; font-family:Arial, Helvetica, sans-serif; color:#1F2933;">
+          <p style="margin:0 0 6px 0; font-size:12px; line-height:16px; letter-spacing:2px; text-transform:uppercase; color:#0B6E62; font-weight:bold;">Conexões na Rede</p>
+          <h2 style="margin:0 0 14px 0; font-size:21px; line-height:27px; color:#1F2933;">Colaboração entre professores da Rede</h2>
+          <p style="margin:0 0 10px 0; font-size:15px; line-height:23px;"><strong>Você gostaria de encontrar algum professor</strong> para compartilhar sua pesquisa, ementa de cursos ou projetos de extensão, para colaboração entre práticas universitárias e, quem sabe, assinaturas conjuntas?</p>
+          <p style="margin:0 0 18px 0; font-size:15px; line-height:23px;"><strong>Você gostaria de propor um webinário</strong> para professores da Rede?</p>
+          <table role="presentation" cellpadding="0" cellspacing="0" border="0" class="btn">
+            <tr><td align="center" bgcolor="#0068A5" style="border-radius:4px;">
+              <a href="mailto:academia@almasocial.org.br?subject=Conex%C3%B5es%20na%20Rede" style="display:inline-block; padding:12px 24px; font-family:Arial, Helvetica, sans-serif; font-size:15px; line-height:18px; color:#FFFFFF; text-decoration:none; font-weight:bold; border-radius:4px;">Fale com a gente &rarr;</a>
+            </td></tr>
+          </table>
+          <p style="margin:10px 0 0 0; font-size:13px; line-height:18px; color:#5A6670;">ou escreva para <a href="mailto:academia@almasocial.org.br" style="color:#0068A5;">academia@almasocial.org.br</a></p>
+        </td></tr>
+      </table>
+    </td>
+  </tr>
+
+  <!-- ========== DICAS E SUGESTÕES ========== -->
+  <tr>
+    <td class="px" style="padding:44px 40px 6px 40px; font-family:Arial, Helvetica, sans-serif;">
+      <table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>
+        <td style="background-color:#119383; padding:6px 12px; font-size:12px; line-height:14px; letter-spacing:2px; color:#FFFFFF; font-weight:bold; text-transform:uppercase;">Dicas e sugestões</td>
+      </tr></table>
+    </td>
+  </tr>
+  <tr>
+    <td class="px" style="padding:16px 40px 0 40px;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+        <tr>
+          <!-- Podcast 1 -->
+          <td class="stack" valign="top" width="50%" style="width:50%; padding-right:8px;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border:1px solid #D9E2E8;">
+              <tr><td style="padding:18px 18px 20px 18px; font-family:Arial, Helvetica, sans-serif; color:#1F2933;">
+                <p style="margin:0 0 6px 0; font-size:12px; line-height:16px; letter-spacing:1px; text-transform:uppercase; color:#0B6E62; font-weight:bold;">&#127911; Podcast · O impacto da Inteligência Artificial</p>
+                <p style="margin:0 0 10px 0; font-size:17px; line-height:22px; font-weight:bold; color:#0068A5;">O Custo Invisível | A era da IA #3</p>
+                <p style="margin:0 0 16px 0; font-size:14px; line-height:21px;">Quais são os custos ambientais, sociais e humanos por trás da IA? O episódio reflete sobre isso e também conta com a participação de Kenzo Soares Seto, pesquisador associado da Yale Law School e doutor em Comunicação pela UFRJ, que ajuda a entender o trabalho, os recursos e as relações de poder que sustentam esses sistemas.</p>
+                <table role="presentation" cellpadding="0" cellspacing="0" border="0" class="btn">
+                  <tr><td align="center" bgcolor="#0068A5" style="border-radius:4px;">
+                    <a href="https://open.spotify.com/episode/5g2sOnAj5CJZaIVgmAj2va" target="_blank" style="display:inline-block; padding:10px 18px; font-family:Arial, Helvetica, sans-serif; font-size:14px; line-height:18px; color:#FFFFFF; text-decoration:none; font-weight:bold; border-radius:4px;">Ouvir episódio &rarr;</a>
+                  </td></tr>
+                </table>
+              </td></tr>
+            </table>
+          </td>
+          <!-- Podcast 2 -->
+          <td class="stack stack-gap" valign="top" width="50%" style="width:50%; padding-left:8px;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border:1px solid #D9E2E8;">
+              <tr><td style="padding:18px 18px 20px 18px; font-family:Arial, Helvetica, sans-serif; color:#1F2933;">
+                <p style="margin:0 0 6px 0; font-size:12px; line-height:16px; letter-spacing:1px; text-transform:uppercase; color:#0B6E62; font-weight:bold;">&#127911; Podcast · InovaSocial</p>
+                <p style="margin:0 0 10px 0; font-size:17px; line-height:22px; font-weight:bold; color:#0068A5;">Ninguém chega sozinho</p>
+                <p style="margin:0 0 16px 0; font-size:14px; line-height:21px;">No segundo episódio da temporada <em>Histórias de uma Coalizão pelo Impacto</em>, conhecemos pessoas que encontraram aliados, enfrentaram desafios e transformaram boas ideias em iniciativas concretas. Uma história sobre encontros, persistência e o poder de construir junto.</p>
+                <table role="presentation" cellpadding="0" cellspacing="0" border="0" class="btn">
+                  <tr><td align="center" bgcolor="#0068A5" style="border-radius:4px;">
+                    <a href="https://inovasocial.com.br/podcast/ninguem-chega-sozinho-coalizao-pelo-impacto" target="_blank" style="display:inline-block; padding:10px 18px; font-family:Arial, Helvetica, sans-serif; font-size:14px; line-height:18px; color:#FFFFFF; text-decoration:none; font-weight:bold; border-radius:4px;">Ouvir episódio &rarr;</a>
+                  </td></tr>
+                </table>
+              </td></tr>
+            </table>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+
+  <!-- ========== ENCERRAMENTO ========== -->
+  <tr>
+    <td class="px" style="padding:44px 40px 30px 40px; font-family:Arial, Helvetica, sans-serif; color:#1F2933;">
+      <p style="margin:0 0 14px 0; font-size:16px; line-height:25px;">A Rede Academia ICE se fortalece porque cada professor, cada universidade e cada parceiro acredita que é possível transformar a sociedade por meio de uma educação comprometida com impacto socioambiental.</p>
+      <p style="margin:0 0 18px 0; font-size:16px; line-height:25px;">Seguimos buscando ainda mais <strong style="color:#0068A5;">colaboração, impacto, inovação e presença territorial</strong>.</p>
+      <p style="margin:0; font-size:15px; line-height:22px;">Obrigada(o) por caminhar conosco nessa jornada!<br><strong>Rede Academia ICE</strong></p>
+    </td>
+  </tr>
+
+  <!-- ========== RODAPÉ ========== -->
+  <tr>
+    <td style="background-color:#119383; height:6px; line-height:6px; font-size:6px;">&nbsp;</td>
+  </tr>
+  <tr>
+    <td align="center" class="px" style="padding:28px 40px 30px 40px; font-family:Arial, Helvetica, sans-serif; background-color:#F4F7F9;">
+      <!-- PENDENTE: logo. Este é o logo "Academia + ICE" da edição anterior. Após a mudança para Instituto Alma Social, confirme qual logo usar e suba a imagem no RD. -->
+      <img src="https://email-editor-production.s3.amazonaws.com/images/369019/Logo_Academia%20%2B%20ICE%20colorido%20%28novo%20lettering%29.png" width="260" alt="Rede Academia ICE" style="display:block; width:260px; max-width:100%; height:auto; margin:0 auto; font-family:Arial, Helvetica, sans-serif; font-size:16px; color:#0068A5; font-weight:bold;">
+      <p style="margin:18px 0 0 0; font-size:13px; line-height:20px; color:#5A6670;">Rede Academia ICE &nbsp;·&nbsp; Instituto Alma Social<br><a href="mailto:academia@almasocial.org.br" style="color:#0068A5;">academia@almasocial.org.br</a></p>
+    </td>
+  </tr>
+
+</table>
+
+</td></tr>
+</table>
+</body>
+</html>
