@@ -173,9 +173,7 @@
     <td class="px" style="padding:20px 40px 0 40px; font-family:Arial, Helvetica, sans-serif; color:#1F2933;">
       <p style="margin:0 0 14px 0; font-size:15px; line-height:23px;">Temos muito orgulho do que construímos ao longo desses anos e queremos seguir contando com vocês para dar vida às conexões, ideias e iniciativas que fazem dessa rede um espaço tão especial.</p>
       <p style="margin:0 0 14px 0; font-size:15px; line-height:23px;">Em março, voltarei para compartilhar mais detalhes sobre os próximos passos do Programa Academia ICE. Até lá, seguimos juntos e de portas abertas para conversar.</p>
-      <p style="margin:0 0 6px 0; font-size:15px; line-height:23px;"><strong>Obrigada por fazerem parte dessa história. Seguimos juntos!</strong></p>
-      <!-- PENDENTE: assinatura da carta (o texto está em 1ª pessoa: "voltarei"). Preencha nome e cargo ou apague a linha abaixo. -->
-      <p style="margin:0; font-size:14px; line-height:20px; color:#5A6670;">[PENDENTE: Nome · Cargo]</p>
+      <p style="margin:0; font-size:15px; line-height:23px;"><strong>Obrigada por fazerem parte dessa história. Seguimos juntos!</strong></p>
     </td>
   </tr>
 
@@ -230,10 +228,28 @@
         <span style="display:inline-block; margin:0 6px 8px 0; background-color:#E8F5F3; color:#0B6E62; font-family:Arial, Helvetica, sans-serif; font-size:13px; line-height:18px; padding:6px 12px; font-weight:bold;">Bancos éticos</span>
         <span style="display:inline-block; margin:0 6px 8px 0; background-color:#E8F5F3; color:#0B6E62; font-family:Arial, Helvetica, sans-serif; font-size:13px; line-height:18px; padding:6px 12px; font-weight:bold;">Greenwashing na Amazônia</span>
       </p>
-      <!-- PENDENTE: link do post no Instagram. Troque PENDENTE-LINK-INSTAGRAM pelo endereço completo (https://www.instagram.com/p/...). -->
-      <table role="presentation" cellpadding="0" cellspacing="0" border="0" class="btn" style="margin-top:6px;">
-        <tr><td align="center" bgcolor="#0068A5" style="border-radius:4px;">
-          <a href="PENDENTE-LINK-INSTAGRAM" target="_blank" style="display:inline-block; padding:12px 24px; font-family:Arial, Helvetica, sans-serif; font-size:15px; line-height:18px; color:#FFFFFF; text-decoration:none; font-weight:bold; border-radius:4px;">Confira no Instagram &rarr;</a>
+      <p style="margin:8px 0 10px 0; font-size:14px; line-height:20px; color:#5A6670;">Confira no Instagram:</p>
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+        <tr><td style="padding:0 0 8px 0;">
+          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border:1px solid #0068A5; border-radius:4px;">
+            <tr><td style="border-radius:4px;">
+              <a href="https://www.instagram.com/p/DbvxuDLCkKo/" target="_blank" style="display:block; padding:12px 16px; font-family:Arial, Helvetica, sans-serif; font-size:15px; line-height:20px; color:#0068A5; text-decoration:none; font-weight:bold;">Apresentação do projeto &nbsp;&rarr;</a>
+            </td></tr>
+          </table>
+        </td></tr>
+        <tr><td style="padding:0 0 8px 0;">
+          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border:1px solid #0068A5; border-radius:4px;">
+            <tr><td style="border-radius:4px;">
+              <a href="https://www.instagram.com/p/Dctk0xcDTYB/" target="_blank" style="display:block; padding:12px 16px; font-family:Arial, Helvetica, sans-serif; font-size:15px; line-height:20px; color:#0068A5; text-decoration:none; font-weight:bold;">Depoimento de Mara Mourão &nbsp;&rarr;</a>
+            </td></tr>
+          </table>
+        </td></tr>
+        <tr><td style="padding:0 0 0 0;">
+          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border:1px solid #0068A5; border-radius:4px;">
+            <tr><td style="border-radius:4px;">
+              <a href="https://www.instagram.com/p/DgGZ254GC6N/" target="_blank" style="display:block; padding:12px 16px; font-family:Arial, Helvetica, sans-serif; font-size:15px; line-height:20px; color:#0068A5; text-decoration:none; font-weight:bold;">Resultados &nbsp;&rarr;</a>
+            </td></tr>
+          </table>
         </td></tr>
       </table>
     </td>
@@ -394,8 +410,17 @@
     <td class="px" style="padding:16px 40px 0 40px;">
       <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border:1px solid #D9E2E8; border-left:4px solid #119383;">
         <tr><td style="padding:20px 22px 22px 20px; font-family:Arial, Helvetica, sans-serif; color:#1F2933;">
-          <p style="margin:0 0 6px 0; font-size:12px; line-height:16px; letter-spacing:1px; text-transform:uppercase; color:#0B6E62; font-weight:bold;">&#127911;&nbsp; Podcast · O impacto da Inteligência Artificial</p>
-          <p style="margin:0 0 10px 0; font-size:18px; line-height:24px; font-weight:bold; color:#0068A5;">O Custo Invisível | A era da IA #3</p>
+          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-bottom:14px;">
+            <tr>
+              <td width="96" valign="top" style="width:96px;">
+                <img src="https://email-editor-production.s3.amazonaws.com/images/369019/ab6765630000ba8acebd843fbbcd9a3c70647573.jpg" width="96" height="96" alt="Capa do episódio O Custo Invisível" style="display:block; width:96px; height:96px; border:0; border-radius:4px; font-family:Arial, Helvetica, sans-serif; font-size:11px; color:#5A6670;">
+              </td>
+              <td valign="middle" style="padding-left:14px; font-family:Arial, Helvetica, sans-serif;">
+                <p style="margin:0 0 6px 0; font-size:12px; line-height:16px; letter-spacing:1px; text-transform:uppercase; color:#0B6E62; font-weight:bold;">&#127911;&nbsp; Podcast · O impacto da Inteligência Artificial</p>
+                <p style="margin:0; font-size:18px; line-height:24px; font-weight:bold; color:#0068A5;">O Custo Invisível | A era da IA #3</p>
+              </td>
+            </tr>
+          </table>
           <p style="margin:0 0 16px 0; font-size:15px; line-height:23px;">Quais são os custos ambientais, sociais e humanos por trás da IA? O episódio reflete sobre isso e também conta com a participação de Kenzo Soares Seto, pesquisador associado da Yale Law School e doutor em Comunicação pela UFRJ, que ajuda a entender o trabalho, os recursos e as relações de poder que sustentam esses sistemas.</p>
           <table role="presentation" cellpadding="0" cellspacing="0" border="0" class="btn">
             <tr><td align="center" bgcolor="#0068A5" style="border-radius:4px;">
@@ -411,8 +436,17 @@
     <td class="px" style="padding:12px 40px 0 40px;">
       <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border:1px solid #D9E2E8; border-left:4px solid #119383;">
         <tr><td style="padding:20px 22px 22px 20px; font-family:Arial, Helvetica, sans-serif; color:#1F2933;">
-          <p style="margin:0 0 6px 0; font-size:12px; line-height:16px; letter-spacing:1px; text-transform:uppercase; color:#0B6E62; font-weight:bold;">&#127911;&nbsp; Podcast · InovaSocial</p>
-          <p style="margin:0 0 10px 0; font-size:18px; line-height:24px; font-weight:bold; color:#0068A5;">Ninguém chega sozinho</p>
+          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-bottom:14px;">
+            <tr>
+              <td width="96" valign="top" style="width:96px;">
+                <img src="https://email-editor-production.s3.amazonaws.com/images/369019/ab6765630000ba8ab1df49f582bc807236d98fae.jpg" width="96" height="96" alt="Capa do episódio Ninguém chega sozinho" style="display:block; width:96px; height:96px; border:0; border-radius:4px; font-family:Arial, Helvetica, sans-serif; font-size:11px; color:#5A6670;">
+              </td>
+              <td valign="middle" style="padding-left:14px; font-family:Arial, Helvetica, sans-serif;">
+                <p style="margin:0 0 6px 0; font-size:12px; line-height:16px; letter-spacing:1px; text-transform:uppercase; color:#0B6E62; font-weight:bold;">&#127911;&nbsp; Podcast · InovaSocial</p>
+                <p style="margin:0; font-size:18px; line-height:24px; font-weight:bold; color:#0068A5;">Ninguém chega sozinho</p>
+              </td>
+            </tr>
+          </table>
           <p style="margin:0 0 16px 0; font-size:15px; line-height:23px;">No segundo episódio da temporada <em>Histórias de uma Coalizão pelo Impacto</em>, conhecemos pessoas que encontraram aliados, enfrentaram desafios e transformaram boas ideias em iniciativas concretas. Uma história sobre encontros, persistência e o poder de construir junto.</p>
           <table role="presentation" cellpadding="0" cellspacing="0" border="0" class="btn">
             <tr><td align="center" bgcolor="#0068A5" style="border-radius:4px;">
