@@ -11,7 +11,7 @@
   Feito para importar no RD Station Marketing (Criar e-mail > importar HTML).
   Largura 600px, layout em tabelas e estilos inline (compatível com Gmail e Outlook).
 
-  ANTES DE ENVIAR, PROCURE POR "PENDENTE" NESTE CÓDIGO: são os pontos que ainda dependem de informação.
+  Pontos que ainda dependem de informação estão marcados com "PENDENTE" neste código.
 -->
 <style>
   body { margin:0; padding:0; }
