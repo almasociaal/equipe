@@ -22,8 +22,6 @@
     .wrap { width:100% !important; }
     .px { padding-left:20px !important; padding-right:20px !important; }
     .h1 { font-size:26px !important; line-height:32px !important; }
-    .stack { display:block !important; width:100% !important; }
-    .stack-gap { padding-top:12px !important; padding-left:0 !important; }
     .btn a { display:block !important; }
   }
 </style>
@@ -95,24 +93,23 @@
           <td style="background-color:#BCA16A; height:4px; line-height:4px; font-size:4px;">&nbsp;</td>
         </tr>
         <!-- TRANSIÇÃO DE MARCA: logo ICE -> logo Instituto Alma Social
-             PENDENTE: suba as duas imagens no RD (logo-ice-branco.png e logo-instituto-alma-social-creme.png)
-             e troque o src abaixo pelo endereço completo que o RD gerar (https://...). -->
+             Imagens hospedadas: Lettering ICE_Branco (1).png e logo-instituto-alma-social-creme (2).png -->
         <tr>
-          <td align="center" style="padding:26px 12px 4px 12px;">
-            <table role="presentation" cellpadding="0" cellspacing="0" border="0" align="center">
+          <td style="padding:28px 26px 8px 26px;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
               <tr>
-                <td align="center" valign="middle" style="padding:0 6px;">
-                  <img src="logo-ice-branco.png" width="64" alt="ICE" style="display:block; width:64px; height:auto; border:0; font-family:Arial, Helvetica, sans-serif; font-size:22px; font-weight:bold; color:#FFFFFF;">
+                <td width="42%" align="center" valign="middle" style="width:42%;">
+                  <img src="https://email-editor-production.s3.amazonaws.com/images/369019/Lettering%20ICE_Branco%20%281%29.png" width="200" alt="ICE - Instituto de Cidadania Empresarial" style="display:block; width:100%; max-width:200px; height:auto; border:0; margin:0 auto; font-family:Arial, Helvetica, sans-serif; font-size:18px; font-weight:bold; color:#FFFFFF;">
                 </td>
-                <td align="center" valign="middle" style="padding:0 10px; font-family:Arial, Helvetica, sans-serif; font-size:24px; line-height:26px; color:#BCA16A; font-weight:bold;">&rarr;</td>
-                <td align="center" valign="middle" style="padding:0 6px;">
-                  <img src="logo-instituto-alma-social-creme.png" width="150" alt="Instituto Alma Social" style="display:block; width:150px; height:auto; border:0; font-family:Arial, Helvetica, sans-serif; font-size:18px; font-weight:bold; color:#FCF6DC;">
+                <td width="12%" align="center" valign="middle" style="width:12%; font-family:Arial, Helvetica, sans-serif; font-size:26px; line-height:26px; color:#BCA16A; font-weight:bold;">&rarr;</td>
+                <td width="46%" align="center" valign="middle" style="width:46%;">
+                  <img src="https://email-editor-production.s3.amazonaws.com/images/369019/logo-instituto-alma-social-creme%20%282%29.png" width="220" alt="Instituto Alma Social" style="display:block; width:100%; max-width:220px; height:auto; border:0; margin:0 auto; font-family:Arial, Helvetica, sans-serif; font-size:18px; font-weight:bold; color:#FCF6DC;">
                 </td>
               </tr>
               <tr>
-                <td align="center" style="padding:8px 6px 0 6px; font-family:Arial, Helvetica, sans-serif; font-size:11px; line-height:14px; letter-spacing:1.5px; text-transform:uppercase; color:#E9D6A8;">Antes</td>
+                <td align="center" style="padding:12px 0 0 0; font-family:Arial, Helvetica, sans-serif; font-size:11px; line-height:14px; letter-spacing:1.5px; text-transform:uppercase; color:#E9D6A8;">Antes</td>
                 <td>&nbsp;</td>
-                <td align="center" style="padding:8px 6px 0 6px; font-family:Arial, Helvetica, sans-serif; font-size:11px; line-height:14px; letter-spacing:1.5px; text-transform:uppercase; color:#E9D6A8;">Agora</td>
+                <td align="center" style="padding:12px 0 0 0; font-family:Arial, Helvetica, sans-serif; font-size:11px; line-height:14px; letter-spacing:1.5px; text-transform:uppercase; color:#E9D6A8;">Agora</td>
               </tr>
             </table>
           </td>
@@ -392,41 +389,37 @@
       </tr></table>
     </td>
   </tr>
+  <!-- Podcast 1 -->
   <tr>
     <td class="px" style="padding:16px 40px 0 40px;">
-      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
-        <tr>
-          <!-- Podcast 1 -->
-          <td class="stack" valign="top" width="50%" style="width:50%; padding-right:8px;">
-            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border:1px solid #D9E2E8;">
-              <tr><td style="padding:18px 18px 20px 18px; font-family:Arial, Helvetica, sans-serif; color:#1F2933;">
-                <p style="margin:0 0 6px 0; font-size:12px; line-height:16px; letter-spacing:1px; text-transform:uppercase; color:#0B6E62; font-weight:bold;">&#127911; Podcast · O impacto da Inteligência Artificial</p>
-                <p style="margin:0 0 10px 0; font-size:17px; line-height:22px; font-weight:bold; color:#0068A5;">O Custo Invisível | A era da IA #3</p>
-                <p style="margin:0 0 16px 0; font-size:14px; line-height:21px;">Quais são os custos ambientais, sociais e humanos por trás da IA? O episódio reflete sobre isso e também conta com a participação de Kenzo Soares Seto, pesquisador associado da Yale Law School e doutor em Comunicação pela UFRJ, que ajuda a entender o trabalho, os recursos e as relações de poder que sustentam esses sistemas.</p>
-                <table role="presentation" cellpadding="0" cellspacing="0" border="0" class="btn">
-                  <tr><td align="center" bgcolor="#0068A5" style="border-radius:4px;">
-                    <a href="https://open.spotify.com/episode/5g2sOnAj5CJZaIVgmAj2va" target="_blank" style="display:inline-block; padding:10px 18px; font-family:Arial, Helvetica, sans-serif; font-size:14px; line-height:18px; color:#FFFFFF; text-decoration:none; font-weight:bold; border-radius:4px;">Ouvir episódio &rarr;</a>
-                  </td></tr>
-                </table>
-              </td></tr>
-            </table>
-          </td>
-          <!-- Podcast 2 -->
-          <td class="stack stack-gap" valign="top" width="50%" style="width:50%; padding-left:8px;">
-            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border:1px solid #D9E2E8;">
-              <tr><td style="padding:18px 18px 20px 18px; font-family:Arial, Helvetica, sans-serif; color:#1F2933;">
-                <p style="margin:0 0 6px 0; font-size:12px; line-height:16px; letter-spacing:1px; text-transform:uppercase; color:#0B6E62; font-weight:bold;">&#127911; Podcast · InovaSocial</p>
-                <p style="margin:0 0 10px 0; font-size:17px; line-height:22px; font-weight:bold; color:#0068A5;">Ninguém chega sozinho</p>
-                <p style="margin:0 0 16px 0; font-size:14px; line-height:21px;">No segundo episódio da temporada <em>Histórias de uma Coalizão pelo Impacto</em>, conhecemos pessoas que encontraram aliados, enfrentaram desafios e transformaram boas ideias em iniciativas concretas. Uma história sobre encontros, persistência e o poder de construir junto.</p>
-                <table role="presentation" cellpadding="0" cellspacing="0" border="0" class="btn">
-                  <tr><td align="center" bgcolor="#0068A5" style="border-radius:4px;">
-                    <a href="https://inovasocial.com.br/podcast/ninguem-chega-sozinho-coalizao-pelo-impacto" target="_blank" style="display:inline-block; padding:10px 18px; font-family:Arial, Helvetica, sans-serif; font-size:14px; line-height:18px; color:#FFFFFF; text-decoration:none; font-weight:bold; border-radius:4px;">Ouvir episódio &rarr;</a>
-                  </td></tr>
-                </table>
-              </td></tr>
-            </table>
-          </td>
-        </tr>
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border:1px solid #D9E2E8; border-left:4px solid #119383;">
+        <tr><td style="padding:20px 22px 22px 20px; font-family:Arial, Helvetica, sans-serif; color:#1F2933;">
+          <p style="margin:0 0 6px 0; font-size:12px; line-height:16px; letter-spacing:1px; text-transform:uppercase; color:#0B6E62; font-weight:bold;">&#127911;&nbsp; Podcast · O impacto da Inteligência Artificial</p>
+          <p style="margin:0 0 10px 0; font-size:18px; line-height:24px; font-weight:bold; color:#0068A5;">O Custo Invisível | A era da IA #3</p>
+          <p style="margin:0 0 16px 0; font-size:15px; line-height:23px;">Quais são os custos ambientais, sociais e humanos por trás da IA? O episódio reflete sobre isso e também conta com a participação de Kenzo Soares Seto, pesquisador associado da Yale Law School e doutor em Comunicação pela UFRJ, que ajuda a entender o trabalho, os recursos e as relações de poder que sustentam esses sistemas.</p>
+          <table role="presentation" cellpadding="0" cellspacing="0" border="0" class="btn">
+            <tr><td align="center" bgcolor="#0068A5" style="border-radius:4px;">
+              <a href="https://open.spotify.com/episode/5g2sOnAj5CJZaIVgmAj2va" target="_blank" style="display:inline-block; padding:12px 24px; font-family:Arial, Helvetica, sans-serif; font-size:15px; line-height:18px; color:#FFFFFF; text-decoration:none; font-weight:bold; border-radius:4px;">Ouvir episódio &rarr;</a>
+            </td></tr>
+          </table>
+        </td></tr>
+      </table>
+    </td>
+  </tr>
+  <!-- Podcast 2 -->
+  <tr>
+    <td class="px" style="padding:12px 40px 0 40px;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border:1px solid #D9E2E8; border-left:4px solid #119383;">
+        <tr><td style="padding:20px 22px 22px 20px; font-family:Arial, Helvetica, sans-serif; color:#1F2933;">
+          <p style="margin:0 0 6px 0; font-size:12px; line-height:16px; letter-spacing:1px; text-transform:uppercase; color:#0B6E62; font-weight:bold;">&#127911;&nbsp; Podcast · InovaSocial</p>
+          <p style="margin:0 0 10px 0; font-size:18px; line-height:24px; font-weight:bold; color:#0068A5;">Ninguém chega sozinho</p>
+          <p style="margin:0 0 16px 0; font-size:15px; line-height:23px;">No segundo episódio da temporada <em>Histórias de uma Coalizão pelo Impacto</em>, conhecemos pessoas que encontraram aliados, enfrentaram desafios e transformaram boas ideias em iniciativas concretas. Uma história sobre encontros, persistência e o poder de construir junto.</p>
+          <table role="presentation" cellpadding="0" cellspacing="0" border="0" class="btn">
+            <tr><td align="center" bgcolor="#0068A5" style="border-radius:4px;">
+              <a href="https://inovasocial.com.br/podcast/ninguem-chega-sozinho-coalizao-pelo-impacto" target="_blank" style="display:inline-block; padding:12px 24px; font-family:Arial, Helvetica, sans-serif; font-size:15px; line-height:18px; color:#FFFFFF; text-decoration:none; font-weight:bold; border-radius:4px;">Ouvir episódio &rarr;</a>
+            </td></tr>
+          </table>
+        </td></tr>
       </table>
     </td>
   </tr>
