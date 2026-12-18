@@ -96,7 +96,7 @@
                     <!-- ===== Texto ===== -->
                     <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%">
                       <tr>
-                        <td class="body-text" style="padding-top:26px; font-family:'Archivo', Arial, Helvetica, sans-serif; font-size:17px; line-height:27px; color:#2E2326;">
+                        <td class="body-text" align="justify" style="text-align:justify; padding-top:26px; font-family:'Archivo', Arial, Helvetica, sans-serif; font-size:17px; line-height:27px; color:#2E2326;">
                           <p style="margin:0 0 18px 0;">Encerramos mais um ciclo com gratidão a todas as pessoas e as organizações que fizeram parte da nossa trajetória em 2026.</p>
                           <p style="margin:0 0 18px 0;">Este ano, também, marca o início de uma nova fase: passamos a ser o <strong style="color:#7A0E2A;">Instituto Alma Social</strong>, renovando nossa identidade e reafirmando o compromisso com o fortalecimento do agir coletivo.</p>
                           <p style="margin:0 0 18px 0;">Agradecemos pelas conexões, trocas e realizações compartilhadas ao longo do ano.</p>
